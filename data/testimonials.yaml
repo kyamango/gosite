@@ -1,18 +1,16 @@
 testimonials:
   - avatar: /images/admin/avatar1.png
-    name: Reza
+    name: Rahmat
     message: >-
-      Layanan optimasi website dari Gosite.or.id sangat efektif. Traffic website
-      saya meningkat signifikan.
+      Layanan optimasi website dari Gosite.or.id sangat efektif. Peringkat
+      website saya meningkat signifikan.
     response: >-
       Kami sangat menghargai ulasan Anda. Terima kasih telah mempercayakan
       kebutuhan digital marketing Anda kepada kami!
     rating: 5
   - avatar: /images/admin/avatar2.png
-    name: Sinta
-    message: >-
-      Saya puas dengan jasa iklan Google Ads dari Gosite.or.id yang menghasilkan
-      banyak pelanggan baru.
+    name: Maya
+    message: Saya puas dengan jasa iklan Google Ads dari Gosite.or.id yang efektif.
     response: >-
       Kami sangat menghargai ulasan Anda. Senang mendengar bahwa Anda puas
       dengan layanan kami!
@@ -21,7 +19,7 @@ testimonials:
     name: Ilham
     message: >-
       Saya menggunakan jasa pembuatan landing page di Gosite.or.id, dan hasilnya
-      sangat membantu.
+      menakjubkan.
     response: >-
       Senang dapat membantu meningkatkan visibilitas website Anda. Terima kasih
       atas kepercayaannya!
@@ -29,26 +27,26 @@ testimonials:
   - avatar: /images/admin/avatar4.png
     name: Rian
     message: >-
-      Iklan Facebook Ads dari Gosite.or.id berkualitas, dan layanannya efisien.
-      Sangat direkomendasikan!
+      Saya sangat puas dengan jasa pembuatan website di Gosite.or.id. Prosesnya
+      efisien dan hasilnya sangat membantu pertumbuhan bisnis saya.
     response: >-
       Terima kasih atas ulasannya. Kami sangat menghargai kepercayaan Anda pada
       layanan kami.
     rating: 5
   - avatar: /images/admin/avatar5.png
-    name: Aulia
+    name: Reni
     message: >-
       Gosite.or.id memberikan solusi tepat untuk promosi online saya. Timnya
       berpengalaman dan hasilnya memuaskan.
     response: >-
-      Terima kasih! Kami senang dapat membantu bisnis Anda berkembang dengan
-      strategi digital terbaik.
+      Kami menghargai ulasan Anda. Terima kasih telah memilih Gosite.or.id untuk
+      kebutuhan pemasaran digital Anda!
     rating: 5
   - avatar: /images/admin/avatar6.png
-    name: Yusuf
+    name: Reza
     message: >-
-      Gosite.or.id berkualitas tinggi dalam promosi bisnis saya. Trafik website
-      saya meningkat pesat.
+      Saya menggunakan jasa Gosite.or.id untuk iklan online, dan hasilnya luar
+      biasa. Layanannya terpercaya.
     response: >-
       Terima kasih atas ulasan positifnya. Kami akan terus memberikan layanan
       terbaik untuk bisnis Anda.
